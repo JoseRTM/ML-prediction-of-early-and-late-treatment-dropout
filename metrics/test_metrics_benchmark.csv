@@ -1,0 +1,17 @@
+model,.metric,.estimate
+Logistic Regression,f_meas,0.4502700063308753
+Logistic Regression,bal_accuracy,0.6016760358478636
+Logistic Regression,roc_auc,0.6739572235031961
+Logistic Regression,mn_log_loss,0.976833964657258
+Random Forest,f_meas,0.46627521859314236
+Random Forest,bal_accuracy,0.6116120099863543
+Random Forest,roc_auc,0.6951075658483756
+Random Forest,mn_log_loss,0.9605418278692551
+XGBoost,f_meas,0.49541979364349537
+XGBoost,bal_accuracy,0.6280029812352511
+XGBoost,roc_auc,0.7176660447549121
+XGBoost,mn_log_loss,0.9329412556655323
+CatBoost,f_meas,0.45466011341071644
+CatBoost,bal_accuracy,0.6035611102030233
+CatBoost,roc_auc,0.678590241415747
+CatBoost,mn_log_loss,0.9734622935037412

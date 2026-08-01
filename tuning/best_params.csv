@@ -1,0 +1,2 @@
+trees,min_n,tree_depth,learn_rate,loss_reduction,sample_size,.config
+780,20,8,0.031758754499839247,0.004176572343135169,0.9086489824771695,iter27

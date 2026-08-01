@@ -1,0 +1,2 @@
+.metric,.estimator,mean,n,std_err,.config
+roc_auc,hand_till,0.7175249231921222,5,0.0014154261182167886,pre0_mod0_post0

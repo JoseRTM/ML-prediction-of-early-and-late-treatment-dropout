@@ -1,0 +1,10 @@
+prediction,truth,n
+completion,completion,8011
+early dropout,completion,791
+late dropout,completion,4600
+completion,early dropout,2028
+early dropout,early dropout,2038
+late dropout,early dropout,3958
+completion,late dropout,3795
+early dropout,late dropout,987
+late dropout,late dropout,11012

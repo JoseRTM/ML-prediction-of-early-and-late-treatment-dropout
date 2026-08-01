@@ -1,0 +1,17 @@
+block,n_vars,.metric,.estimator,.estimate
+A,12,f_meas,macro,0.4307152914886152
+A,12,bal_accuracy,macro,0.5884733635293606
+A,12,roc_auc,hand_till,0.6656486835625877
+A,12,mn_log_loss,multiclass,0.9867836460206041
+B,24,f_meas,macro,0.45927237809983973
+B,24,bal_accuracy,macro,0.6037425683525259
+B,24,roc_auc,hand_till,0.6856933472890638
+B,24,mn_log_loss,multiclass,0.9689725585892652
+C,27,f_meas,macro,0.4978655029471035
+C,27,bal_accuracy,macro,0.6295274806090166
+C,27,roc_auc,hand_till,0.7192804148343269
+C,27,mn_log_loss,multiclass,0.9302125788728465
+D,32,f_meas,macro,0.4975080313667672
+D,32,bal_accuracy,macro,0.629275000106869
+D,32,roc_auc,hand_till,0.7192644174463956
+D,32,mn_log_loss,multiclass,0.9301931605767025

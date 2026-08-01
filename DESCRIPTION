@@ -1,0 +1,55 @@
+Package: suddropout
+Title: Multiclass Prediction of Substance-Use Treatment Dropout
+Version: 1.0.0
+Authors@R: c(
+    person("José", "Ruiz-Tagle Maturana", role = c("aut", "cre")),
+    person("Álvaro", "Castillo-Carniglia", role = "ctb")
+  )
+Description: Reproducible analysis pipeline for developing, internally
+    validating, calibrating, and interpreting multiclass machine-learning
+    models of substance-use disorder treatment completion, early dropout,
+    and late dropout in Chile.
+License: file LICENSE
+Encoding: UTF-8
+Depends:
+    R (>= 4.4.0)
+Imports:
+    bundle,
+    catboost,
+    DiagrammeR,
+    DiagrammeRsvg,
+    doParallel,
+    dplyr,
+    finetune,
+    forcats,
+    furrr,
+    ggplot2,
+    glmnet,
+    GPfit,
+    gt,
+    gtsummary,
+    pacman,
+    parallel,
+    patchwork,
+    probably,
+    purrr,
+    ranger,
+    readr,
+    recipes,
+    rlang,
+    rsvg,
+    rsample,
+    scales,
+    shapviz,
+    stringr,
+    tableone,
+    tibble,
+    tidymodels,
+    tidyr,
+    treesnip,
+    tune,
+    vip,
+    workflows,
+    workflowsets,
+    xgboost,
+    yardstick
